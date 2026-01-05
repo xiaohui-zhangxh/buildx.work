@@ -22,7 +22,7 @@ gem "jbuilder"
 gem "openssl", "~> 3.3", ">= 3.3.2"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
 
 # Warden for authentication management
 gem "warden", "~> 1.2.9"
